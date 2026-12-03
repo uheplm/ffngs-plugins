@@ -37,8 +37,8 @@ tags = ["niri", "utility", "bar"]
 [[plugin]]
 id = "ffngs/mxmouse"
 name = "MX Mouse"
-version = "1.0.12"
-updated_at = 1793428958
+version = "1.0.21"
+updated_at = 1793665328
 added_at = 1793424040
 author = "ffngs"
 license = "MIT"
@@ -50,12 +50,51 @@ tags = ["niri", "utility", "panel", "bar"]
 [[plugin]]
 id = "ffngs/googlehome"
 name = "Google Home"
-version = "1.0.13"
-updated_at = 1793428958
+version = "1.0.37"
+updated_at = 1793665328
 added_at = 1793428958
 author = "ffngs"
 license = "MIT"
 icon = "brand-google-home"
-description = "Control playback and cast media to Google Home Mini speakers."
+description = "Control Google Home speaker playback and volume."
 plugin_api = 43
 tags = ["audio", "media", "panel", "utility"]
+
+[[plugin]]
+id = "ffngs/binary-clock"
+name = "Binary Clock"
+version = "1.0.0"
+updated_at = 1794185318
+added_at = 1794185318
+author = "ffngs"
+license = "MIT"
+icon = "clock"
+description = "Show the local time in a compact Braille-style binary clock."
+plugin_api = 43
+tags = ["clock", "time", "desktop", "utility"]
+
+[[plugin]]
+id = "amancode22/global-menu"
+name = "Global Menu"
+version = "1.6.0"
+updated_at = 1796209428
+added_at = 1796209428
+author = "amancode22"
+license = "GPL-3.0-or-later"
+icon = "menu-2"
+description = "macOS style menu bar: the focused application's menus move into the top bar."
+plugin_api = 43
+tags = ["bar", "panel", "system"]
+
+[[plugin]]
+id = "ffngs/context-menu"
+name = "Context Menu"
+version = "1.0.0"
+updated_at = 1796301501
+added_at = 1796301501
+author = "ffngs"
+license = "MIT"
+icon = "menu-2"
+description = "Create context-specific dropdown menus with custom actions."
+plugin_api = 43
+tags = ["audio", "media", "network", "panel", "productivity", "system", "utility"]

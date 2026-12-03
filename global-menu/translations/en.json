@@ -1,0 +1,141 @@
+{
+  "settings": {
+    "show_app_name": {
+      "label": "Show application name",
+      "description": "Show the focused application's name in front of its menus."
+    },
+    "shortcut_menus": {
+      "label": "Shortcut menus",
+      "description": "Show curated menus for applications that export none. Clicking an item sends its keyboard shortcut to the window (needs wtype)."
+    },
+    "fallback_menus": {
+      "label": "Fallback menus",
+      "description": "Show window and session actions when the application exports no menu at all."
+    },
+    "highlight_color": {
+      "label": "Highlight color",
+      "description": "Theme color used for the open menu's label and the hovered or selected menu row.",
+      "option": {
+        "primary": "Primary",
+        "secondary": "Secondary",
+        "tertiary": "Tertiary"
+      }
+    },
+    "highlight_style": {
+      "label": "Highlight style",
+      "description": "Tint shades the highlight faintly with the color; Solid fills it completely and switches the text on it to a contrasting color.",
+      "option": {
+        "tint": "Tint",
+        "solid": "Solid"
+      }
+    },
+    "max_menus": {
+      "label": "Menu labels in the bar",
+      "description": "Maximum top-level menu labels shown before truncation; 0 shows every menu."
+    },
+    "bar_max_width": {
+      "label": "Menu bar width budget",
+      "description": "Maximum width in px for the app name and menu labels before the rest moves under the » button; 0 fits to half of the screen width."
+    },
+    "widget_gap": {
+      "label": "Widget spacing",
+      "description": "Horizontal spacing in px between the application name, menu labels, and overflow button."
+    },
+    "menu_font_family": {
+      "label": "Font family",
+      "description": "Font used for the menu bar and popup items. Leave empty to use the shell default."
+    },
+    "app_font_family": {
+      "label": "Application name font family",
+      "description": "Font family used only for the application name. Leave empty to use the shell default."
+    },
+    "app_font_weight": {
+      "label": "Application name font weight",
+      "description": "Font weight used only for the application name.",
+      "option": {
+        "normal": "Normal",
+        "medium": "Medium",
+        "semibold": "Semibold",
+        "bold": "Bold"
+      }
+    },
+    "app_font_size": {
+      "label": "Application name font size",
+      "description": "Text size in px used only for the application name."
+    },
+    "app_letter_spacing": {
+      "label": "Application name letter spacing",
+      "description": "Additional spacing between application name characters, from none to three thin spaces."
+    },
+    "menu_font_weight": {
+      "label": "Font weight",
+      "description": "Font weight used for menu labels and popup items.",
+      "option": {
+        "normal": "Normal",
+        "medium": "Medium",
+        "semibold": "Semibold",
+        "bold": "Bold"
+      }
+    },
+    "font_size": {
+      "label": "Font size",
+      "description": "Text size in px for menu labels and popup items."
+    },
+    "letter_spacing": {
+      "label": "Letter spacing",
+      "description": "Additional spacing between characters, from none to three thin spaces."
+    },
+    "padding_x": {
+      "label": "Widget horizontal padding",
+      "description": "Horizontal padding in px around each menu bar pill."
+    },
+    "padding_y": {
+      "label": "Widget vertical padding",
+      "description": "Vertical padding in px around each menu bar pill."
+    },
+    "show_app_icon": {
+      "label": "Show application icon",
+      "description": "Show the focused application's icon beside its name in the menu bar."
+    },
+    "popup_max_height": {
+      "label": "Popup menu max height",
+      "description": "Maximum height in px for the popup's scrollable item list."
+    },
+    "item_background": {
+      "label": "Item background",
+      "description": "Background style for popup menu items.",
+      "option": {
+        "subtle": "Subtle",
+        "surface_container": "Surface container",
+        "surface_container_high": "High surface container",
+        "none": "None"
+      }
+    },
+    "item_hover_color": {
+      "label": "Item hover color",
+      "description": "Color used for hovered and keyboard-selected menu items.",
+      "option": {
+        "highlight": "Plugin highlight color",
+        "primary": "Primary",
+        "secondary": "Secondary",
+        "tertiary": "Tertiary"
+      }
+    },
+    "item_gap": {
+      "label": "Item spacing",
+      "description": "Vertical spacing in px between popup menu items."
+    },
+    "item_content_gap": {
+      "label": "Item content spacing",
+      "description": "Horizontal spacing in px between the icon, label, accelerator, and submenu marker."
+    },
+    "item_padding_x": {
+      "label": "Item horizontal padding",
+      "description": "Horizontal padding in px inside each popup menu item."
+    },
+    "item_padding_y": {
+      "label": "Item vertical padding",
+      "description": "Additional vertical padding in px inside each popup menu item."
+    }
+  }
+}

@@ -5,6 +5,9 @@
 		},
 		{
 			"path": "../../.local/src/nnmxd"
+		},
+		{
+			"path": "../../.local/state/noctalia/plugins/materialized/community"
 		}
 	],
 	"settings": {

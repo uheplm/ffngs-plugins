@@ -1,0 +1,14 @@
+id = "ffngs/binary-clock"
+name = "Binary Clock"
+version = "1.0.0"
+plugin_api = 43
+author = "ffngs"
+license = "MIT"
+icon = "clock"
+description = "Show the local time in a compact Braille-style binary clock."
+dependencies = []
+tags = ["clock", "time", "desktop", "utility"]
+
+[[desktop_widget]]
+id = "clock"
+entry = "widget.luau"
