@@ -1,0 +1,38 @@
+id = "ffngs/climaton-heater"
+name = "ClimatOn Heater"
+version = "1.0.2"
+plugin_api = 43
+author = "ffngs"
+license = "MIT"
+icon = "temperature"
+description = "Monitor and control a local Syncleo-compatible heater."
+dependencies = ["python3", "avahi-browse"]
+tags = ["hardware", "network", "panel", "service", "utility"]
+
+[[service]]
+id = "syncleo"
+entry = "service.luau"
+
+[[widget]]
+id = "status"
+entry = "widget.luau"
+
+[[panel]]
+id = "control"
+entry = "panel.luau"
+width = 420
+height = "content"
+max_height = 760
+placement = "floating"
+position = "auto"
+capture_keys = ["Escape"]
+
+[[panel]]
+id = "settings"
+entry = "settings.luau"
+width = 420
+height = "content"
+max_height = 760
+placement = "floating"
+position = "auto"
+capture_keys = ["Escape"]

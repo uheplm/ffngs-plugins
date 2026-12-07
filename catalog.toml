@@ -98,3 +98,16 @@ icon = "menu-2"
 description = "Create context-specific dropdown menus with custom actions."
 plugin_api = 43
 tags = ["audio", "media", "network", "panel", "productivity", "system", "utility"]
+
+[[plugin]]
+id = "ffngs/climaton-heater"
+name = "ClimatOn Heater"
+version = "1.0.2"
+updated_at = 1796641202
+added_at = 1796640883
+author = "ffngs"
+license = "MIT"
+icon = "temperature"
+description = "Monitor and control a local Syncleo-compatible heater."
+plugin_api = 43
+tags = ["hardware", "network", "panel", "service", "utility"]
